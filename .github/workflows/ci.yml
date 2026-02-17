@@ -43,7 +43,7 @@ jobs:
       run: |
         cpanm --installdeps --notest --verbose .
 
-     - name: Run tests
+    - name: Run tests
       env:
         AUTHOR_TESTING: 1
         RELEASE_TESTING: 1
